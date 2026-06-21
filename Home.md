@@ -4,6 +4,7 @@ Welcome to the **Save-Game-Link** wiki!
 
 Copy-paste any of these into your `db.json`:
 
+- [Anodyne](./Anodyne)
 - [Banished](./Banished)
 - [DOOM 2016](./DOOM-2016)
 - [FTL](./FTL)
