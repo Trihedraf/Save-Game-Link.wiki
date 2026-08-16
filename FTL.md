@@ -4,11 +4,11 @@
     "paths": {
         "Saves": {
             "origin": "data\\FTL\\Saves",
-            "link": "$env:USERPROFILE\\Documents\\My Games\\FasterThanLight"
+            "linkWindows": "$env:USERPROFILE\\Documents\\My Games\\FasterThanLight"
         },
         "Settings": {
             "origin": "data\\FTL\\Settings",
-            "link": "$env:APPDATA\\FasterThanLight"
+            "linkWindows": "$env:APPDATA\\FasterThanLight"
         }
     }
 }

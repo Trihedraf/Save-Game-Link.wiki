@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Hatred",
-            "link": "$env:GOGGAMES\\Hatred\\Saved"
+            "linkWindows": "$env:GOGGAMESWIN\\Hatred\\Saved"
         }
     }
 }

@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Battlefield 2042",
-            "link": "$env:USERPROFILE\\Documents\\Battlefield 2042"
+            "linkWindows": "$env:USERPROFILE\\Documents\\Battlefield 2042"
         }
     }
 }

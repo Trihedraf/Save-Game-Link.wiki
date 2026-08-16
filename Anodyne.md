@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Anodyne",
-            "link": "$env:APPDATA\\AnodyneFNA"
+            "linkWindows": "$env:APPDATA\\AnodyneFNA"
         }
     }
 }

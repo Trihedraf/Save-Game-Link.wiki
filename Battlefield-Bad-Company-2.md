@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Battlefield Bad Company 2",
-            "link": "$env:USERPROFILE\\Documents\\BFBC2"
+            "linkWindows": "$env:USERPROFILE\\Documents\\BFBC2"
         }
     }
 }

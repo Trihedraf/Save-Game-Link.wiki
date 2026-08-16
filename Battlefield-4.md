@@ -4,7 +4,7 @@
     "paths": {
         "Settings": {
             "origin": "data\\Battlefield 4",
-            "link": "$env:USERPROFILE\\Documents\\Battlefield 4"
+            "linkWindows": "$env:USERPROFILE\\Documents\\Battlefield 4"
         }
     }
 }

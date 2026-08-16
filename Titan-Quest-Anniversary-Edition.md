@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Titan Quest Anniversary Edition",
-            "link": "$env:USERPROFILE\\Documents\\My Games\\Titan Quest - Immortal Throne"
+            "linkWindows": "$env:USERPROFILE\\Documents\\My Games\\Titan Quest - Immortal Throne"
         }
     }
 }

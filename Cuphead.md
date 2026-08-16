@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Cuphead",
-            "link": "$env:APPDATA\\Cuphead"
+            "linkWindows": "$env:APPDATA\\Cuphead"
         }
     }
 }

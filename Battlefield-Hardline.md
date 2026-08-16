@@ -4,7 +4,7 @@
     "paths": {
         "Settings": {
             "origin": "data\\Battlefield Hardline\\Settings",
-            "link": "$env:USERPROFILE\\Documents\\BFH\\settings"
+            "linkWindows": "$env:USERPROFILE\\Documents\\BFH\\settings"
         }
     }
 }

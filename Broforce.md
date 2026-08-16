@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Broforce",
-            "link": "$env:GOGGAMES\\Broforce\\Saves"
+            "linkWindows": "$env:GOGGAMESWIN\\Broforce\\Saves"
         }
     }
 }

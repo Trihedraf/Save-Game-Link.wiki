@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Saints Row the Third",
-            "link": "$env:LOCALAPPDATA\\Saints Row The Third"
+            "linkWindows": "$env:LOCALAPPDATA\\Saints Row The Third"
         }
     }
 }

@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Battlefield 3",
-            "link": "$env:USERPROFILE\\Documents\\Battlefield 3"
+            "linkWindows": "$env:USERPROFILE\\Documents\\Battlefield 3"
         }
     }
 }

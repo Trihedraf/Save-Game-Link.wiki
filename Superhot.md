@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Superhot",
-            "link": "$env:USERPROFILE\\AppData\\LocalLow\\SUPERHOT_Team\\SUPERHOT"
+            "linkWindows": "$env:USERPROFILE\\AppData\\LocalLow\\SUPERHOT_Team\\SUPERHOT"
         }
     }
 }

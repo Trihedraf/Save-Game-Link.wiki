@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Banished",
-            "link": "$env:USERPROFILE\\Documents\\Banished\\Save"
+            "linkWindows": "$env:USERPROFILE\\Documents\\Banished\\Save"
         }
     }
 }

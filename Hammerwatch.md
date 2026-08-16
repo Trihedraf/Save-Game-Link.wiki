@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Hammerwatch",
-            "link": "$env:GOGGAMES\\Hammerwatch\\saves"
+            "linkWindows": "$env:GOGGAMESWIN\\Hammerwatch\\saves"
         }
     }
 }

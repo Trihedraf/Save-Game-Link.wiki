@@ -4,7 +4,7 @@
     "paths": {
         "Saves": {
             "origin": "data\\Dead Cells",
-            "link": "$env:GOGGAMES\\Dead Cells\\save"
+            "linkWindows": "$env:GOGGAMESWIN\\Dead Cells\\save"
         }
     }
 }
